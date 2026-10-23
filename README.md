@@ -1,6 +1,6 @@
 # 👋 Olá, me chamo Luiz Augusto
 
-🎂 Idade: 21 anos  
+🎂 Idade: 22 anos  
 🎓 Estudante de Licenciatura em Computação  
 💻 Apaixonado por tecnologia e aprendizado contínuo  
 
